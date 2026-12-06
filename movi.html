@@ -37,6 +37,7 @@ footer{padding-top:18px;padding-bottom:30px;border-top:1px solid var(--line);col
 <a href="#servicio">Cómo funciona</a>
 <a href="#pagos">Precios y pagos</a>
 <a href="#cancelaciones">Cancelaciones y reclamos</a>
+<a href="#saldo">Saldo y beneficios</a>
 <a href="#retracto">Retracto y garantía</a>
 <a href="#terminos">Términos y condiciones</a>
 <a href="privacidad.html">Política de privacidad</a>
@@ -59,7 +60,7 @@ footer{padding-top:18px;padding-bottom:30px;border-top:1px solid var(--line);col
 <li>El pasajero indica el punto de recogida y el destino y ve el <strong>precio total antes de confirmar</strong>. Puede ofrecer un precio mayor al calculado.</li>
 <li>Los conductores cercanos reciben la solicitud y uno la acepta. El pasajero ve los datos del conductor y el avance del viaje en el mapa.</li>
 <li>Cuando el conductor llega, el pasajero le entrega un <strong>PIN de 4 dígitos</strong> que inicia el viaje.</li>
-<li>Al llegar al destino el viaje termina y se realiza el pago.</li>
+<li>Al llegar al destino el viaje termina. El pago con tarjeta se cobra cuando un conductor acepta el viaje y cualquier diferencia se cobra al terminar.</li>
 </ol>
 <p><strong>Envío de paquetes:</strong> se pide desde la misma pantalla de viaje. Al iniciar el viaje, quien envía recibe un segundo código, que entrega a la persona que recibe el paquete para confirmar la entrega.</p>
 
@@ -70,17 +71,28 @@ footer{padding-top:18px;padding-bottom:30px;border-top:1px solid var(--line);col
 <li>Cuando la ruta pasa por peajes, estos se suman al precio según la tarifa vigente de cada peaje (en rutas de Chile, desde $900 hasta $4.250 por peaje para automóviles).</li>
 <li>Cuando la ruta tiene peajes, el precio los incluye y se indica «peaje incluido».</li>
 <li><strong>Efectivo:</strong> se paga al conductor al terminar el viaje.</li>
-<li><strong>Tarjeta:</strong> se inscribe una sola vez mediante el servicio de Cargo Automático de Flow y el cobro se realiza automáticamente al terminar el viaje, por el monto informado. Móvi no almacena el número completo ni el código de seguridad de la tarjeta.</li>
+<li><strong>Tarjeta:</strong> se inscribe una sola vez mediante el servicio de Cargo Automático de Flow y el cobro se realiza automáticamente en el momento en que un conductor acepta el viaje, por el monto informado. Si el pago es rechazado (por ejemplo, por fondos insuficientes), el viaje se cancela sin cargo y se avisa por notificación; si el rechazo ocurre con el viaje ya iniciado, el monto queda pendiente y se suma al siguiente viaje. Las diferencias de precio que surjan durante el viaje (por ejemplo, por tiempo extra) se cobran al terminar. Móvi no almacena el número completo ni el código de seguridad de la tarjeta.</li>
+<li><strong>Transferencia:</strong> el pago se realiza mediante transferencia bancaria a través de Flow. Al aceptarse el viaje, el pasajero tiene 5 minutos para completar la transferencia; si no se recibe a tiempo, el viaje se cancela sin cargo. El viaje no puede iniciarse mientras el pago esté pendiente. Móvi confirma cada pago consultando directamente a Flow.</li>
+<li><strong>Saldo:</strong> permite pagar parte del viaje con el saldo promocional de tu cuenta (hasta el 30 % del valor del viaje); el resto se cobra a tu tarjeta. Ver la sección Saldo promocional y beneficios.</li>
 </ul>
 
 <h2 id="cancelaciones">Cancelaciones y reclamos</h2>
 <ul>
-<li>Si el pasajero cancela antes de que el conductor llegue, no hay cargo.</li>
-<li>Si el pasajero cancela cuando el conductor ya llegó y el viaje aún no comienza, se cobra un cargo de cancelación: 50 % del valor del viaje si este es menor a $5.000, o 30 % si es mayor.</li>
-<li>Si el pasajero cancela con el viaje iniciado, se cobra el viaje completo.</li>
-<li>Si cancela el conductor, no se cobra nada al pasajero.</li>
+<li>Si el pasajero cancela dentro de los primeros 5 minutos desde que un conductor acepta el viaje, no hay cargo, haya llegado o no el conductor.</li>
+<li>Si el pasajero cancela una vez transcurridos esos 5 minutos y antes de que el viaje comience (antes de ingresar el PIN), se cobra un cargo de cancelación del 20 % del valor del viaje, sin importar cuánto tiempo haya pasado. El motivo se informa por notificación.</li>
+<li>Si el pasajero cancela con el viaje ya iniciado, se cobra el tramo recorrido hasta ese momento, en proporción al recorrido total (con un cargo mínimo del 10 % del valor del viaje). El porcentaje recorrido y el monto se informan por notificación.</li>
+<li>Si cancela el conductor, no se cobra nada al pasajero y, si corresponde, la solicitud sigue buscando otro conductor.</li>
 </ul>
+<p><strong>Cobro y devoluciones al cancelar:</strong> el viaje con tarjeta se cobra cuando un conductor lo acepta. Si el viaje se cancela sin cargo (cancelación dentro de los primeros 5 minutos, cancelación del conductor, falta de conductores disponibles o pago no aprobado), el monto cobrado se devuelve a tu saldo en Móvi, que no vence, o, si lo prefieres, a tu medio de pago original solicitándolo por correo. Si hay cargo de cancelación, este se descuenta de lo ya cobrado y el resto se devuelve. Si ningún conductor toma tu viaje en 12 minutos, la solicitud se cancela sin cargo y puedes pedirla de nuevo. Los cargos y los pagos rechazados se informan por notificación indicando el motivo.</p>
 <p><strong>Reclamos y devoluciones:</strong> si tienes un problema con un viaje o un cobro, escríbenos a <a href="mailto:movipasajero@gmail.com">movipasajero@gmail.com</a> indicando la fecha y el detalle. Respondemos dentro de 5 días hábiles y, si corresponde devolver un cobro, se reembolsa por el mismo medio de pago.</p>
+
+<h2 id="saldo">Saldo promocional y beneficios</h2>
+<ul>
+<li>Los pagos con tarjeta pueden incluir un descuento del 1,5 % sobre el valor del viaje, que se muestra tachando el precio original, y un saldo promocional equivalente al 1 % del viaje, que se acredita al terminar el viaje.</li>
+<li>El saldo promocional es un beneficio de Móvi: sirve solo para pagar viajes dentro de la app (hasta el 30 % del valor de cada viaje cuando se elige el método Saldo), no se puede retirar ni transferir a terceros y vence a los 60 días de acreditado.</li>
+<li>El saldo que proviene de una devolución (viaje cancelado sin cargo) no vence y puede devolverse a tu medio de pago original escribiendo a <a href="mailto:movipasajero@gmail.com">movipasajero@gmail.com</a>.</li>
+<li>Móvi puede modificar o terminar los beneficios avisando en la app; los cambios no afectan el saldo ya acreditado.</li>
+</ul>
 
 <h2 id="retracto">Derecho a retracto y garantía legal</h2>
 <p>El servicio de transporte se presta en el momento y en la forma que el usuario solicita, y su ejecución comienza de inmediato. Conforme a la Ley N.º 19.496 y su reglamento, se informa expresamente, antes de contratar, que este servicio queda excluido del derecho a retracto.</p>
@@ -92,8 +104,9 @@ footer{padding-top:18px;padding-bottom:30px;border-top:1px solid var(--line);col
 <li><strong>Requisitos.</strong> Para usar Móvi debes ser mayor de 18 años, entregar datos verdaderos y mantener tu cuenta actualizada. Podemos pedir verificación de identidad.</li>
 <li><strong>Rol de Móvi.</strong> Móvi es una plataforma que facilita el contacto entre pasajeros y conductores. Los conductores deben presentar y mantener vigentes los documentos que se les exigen para operar.</li>
 <li><strong>Uso y seguridad.</strong> El viaje comienza solo cuando el conductor ingresa el PIN que entrega el pasajero. Se exige un trato respetuoso. Los usuarios pueden calificar, comentar y reportar; reportar sin motivo puede causar el bloqueo de la cuenta.</li>
-<li><strong>Precios y pagos.</strong> Se rigen por lo indicado en la sección Precios y pagos. El pasajero acepta que el cobro con tarjeta se realiza automáticamente al terminar el viaje.</li>
+<li><strong>Precios y pagos.</strong> Se rigen por lo indicado en la sección Precios y pagos. El pasajero acepta que el cobro con tarjeta se realiza automáticamente cuando un conductor acepta el viaje, que las diferencias de precio durante el viaje (por ejemplo, por tiempo extra o tráfico) se cobran al terminar, y que si un pago es rechazado el viaje se cancela o, si ya inició, el monto queda pendiente para el siguiente viaje.</li>
 <li><strong>Cancelaciones.</strong> Se rigen por la sección Cancelaciones y reclamos.</li>
+<li><strong>Saldo promocional.</strong> Se rige por la sección Saldo promocional y beneficios. Móvi puede modificar o terminar los beneficios avisando en la app, sin afectar el saldo ya acreditado hasta su vencimiento.</li>
 <li><strong>Envío de paquetes.</strong> Está prohibido enviar objetos ilícitos, peligrosos o cuyo transporte esté restringido por ley. El código de entrega solo debe darse a la persona que recibe el paquete.</li>
 <li><strong>Conductas no permitidas.</strong> Uso fraudulento de la plataforma, suplantación de identidad, solicitar viajes sin intención de realizarlos y cualquier conducta que ponga en riesgo a otras personas. Móvi puede suspender o bloquear cuentas que incumplan estos términos.</li>
 <li><strong>Disponibilidad.</strong> Procuramos que las apps funcionen sin interrupciones, pero pueden existir fallas o mantenciones. La disponibilidad de conductores depende de la zona y la hora.</li>
